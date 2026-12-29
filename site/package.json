@@ -14,8 +14,8 @@
     "preview": "node scripts/serve.mjs"
   },
   "devDependencies": {
-    "@playwright/test": "1.62.1",
+    "@playwright/test": "1.66.1",
     "esptool-js": "0.7.0",
-    "marked": "17.0.5"
+    "marked": "18.4.4"
   }
 }
